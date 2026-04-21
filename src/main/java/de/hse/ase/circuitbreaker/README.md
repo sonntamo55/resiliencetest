@@ -1,0 +1,3 @@
+If service call is giving errors more than expected, stop calling that service for certain wait time & take some alternate recovery path during that time. After wait is over, check if service stopped giving error with limited calls & then resume calling service else wait again. This avoids unnecessary network traffic & also unwanted load on service when its already known to throw errors that time.
+
+https://itsallbinary.com/resilience4j-circuit-breaker-basics-runtime-behavior-state-changes-simple-example-for-beginners/
